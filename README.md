@@ -25,7 +25,7 @@ I care a lot about **clean architecture and proven patterns** like Use Case, Rep
 - 👯 Looking to collaborate on **open source backend projects** (Java/Spring Boot, Go, .NET)
 - 💬 Ask me about **Spring Boot, event-driven architecture, Outbox/Inbox, observability and CI/CD**
 - 🎓 Planning a **master's degree** in distributed and scalable systems
-- 📍 Based in Piauí, Brazil — **open to relocation and remote work**
+- 📍 **open to relocation and remote work**
 
 ---
 
